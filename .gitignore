@@ -1,0 +1,14 @@
+# STM32CubeIDE specific
+Debug/
+Release/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+
+# OS specific
+.DS_Store
+Thumbs.db
